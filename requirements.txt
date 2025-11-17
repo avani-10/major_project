@@ -1,0 +1,8 @@
+flask
+pandas
+opencv-python
+numpy
+openpyxl
+onnxruntime
+mediapipe
+scikit-learn
